@@ -1,0 +1,79 @@
+{
+  "providers": {
+    "google_flights": {
+      "dayKey": "2026-11-28",
+      "monthKey": "2026-11",
+      "callsToday": 1,
+      "callsThisMonth": 1,
+      "totalCalls": 1,
+      "totalOk": 0,
+      "totalErrors": 1,
+      "consecutiveFailures": 1,
+      "circuitOpenUntil": "2026-11-28T20:14:05.643Z",
+      "lastSuccessAt": null,
+      "lastErrorAt": "2026-11-28T18:44:05.643Z",
+      "lastError": "Google Flights CAPTCHA / consent challenge"
+    },
+    "allegiant_direct": {
+      "dayKey": "2026-11-28",
+      "monthKey": "2026-11",
+      "callsToday": 1,
+      "callsThisMonth": 1,
+      "totalCalls": 1,
+      "totalOk": 0,
+      "totalErrors": 1,
+      "consecutiveFailures": 1,
+      "circuitOpenUntil": "2026-11-28T20:38:06.923Z",
+      "lastSuccessAt": null,
+      "lastErrorAt": "2026-11-28T18:38:06.923Z",
+      "lastError": "Allegiant bot protection HTTP 403 (circuit tripped)"
+    },
+    "frontier_direct": {
+      "dayKey": "2026-11-28",
+      "monthKey": "2026-11",
+      "callsToday": 1,
+      "callsThisMonth": 1,
+      "totalCalls": 1,
+      "totalOk": 0,
+      "totalErrors": 1,
+      "consecutiveFailures": 1,
+      "circuitOpenUntil": "2026-11-28T20:38:38.202Z",
+      "lastSuccessAt": null,
+      "lastErrorAt": "2026-11-28T18:38:38.202Z",
+      "lastError": "Frontier returned challenge/HTML instead of fare JSON"
+    },
+    "ignav": {
+      "dayKey": "2026-11-28",
+      "monthKey": "2026-11",
+      "callsToday": 4,
+      "callsThisMonth": 4,
+      "totalCalls": 4,
+      "totalOk": 4,
+      "totalErrors": 0,
+      "consecutiveFailures": 0,
+      "circuitOpenUntil": null,
+      "lastSuccessAt": "2026-11-28T18:44:21.863Z",
+      "lastErrorAt": null,
+      "lastError": null
+    }
+  },
+  "runs": [
+    {
+      "startedAt": "2026-11-28T18:38:05.903Z",
+      "finishedAt": "2026-11-28T18:44:23.406Z",
+      "mode": "incremental",
+      "route": null,
+      "mock": false,
+      "attempted": 349,
+      "batchRequests": 344,
+      "batchFilled": 0,
+      "ok": 4,
+      "failed": 1,
+      "rtOk": 0,
+      "byProvider": {
+        "ignav": 4
+      },
+      "stopReason": "all active providers exhausted or cooling down"
+    }
+  ]
+}
