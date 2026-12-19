@@ -1,49 +1,49 @@
 {
   "providers": {
     "google_flights": {
-      "dayKey": "2026-12-18",
+      "dayKey": "2026-12-19",
+      "monthKey": "2026-12",
+      "callsToday": 1,
+      "callsThisMonth": 19,
+      "totalCalls": 22,
+      "totalOk": 1,
+      "totalErrors": 21,
+      "consecutiveFailures": 1,
+      "circuitOpenUntil": "2026-12-19T17:20:21.185Z",
+      "lastSuccessAt": "2026-12-16T05:05:18.633Z",
+      "lastErrorAt": "2026-12-19T15:50:21.185Z",
+      "lastError": "Google Flights CAPTCHA / consent challenge"
+    },
+    "allegiant_direct": {
+      "dayKey": "2026-12-19",
       "monthKey": "2026-12",
       "callsToday": 1,
       "callsThisMonth": 18,
       "totalCalls": 21,
-      "totalOk": 1,
-      "totalErrors": 20,
-      "consecutiveFailures": 1,
-      "circuitOpenUntil": "2026-12-18T18:15:41.292Z",
-      "lastSuccessAt": "2026-12-16T05:05:18.633Z",
-      "lastErrorAt": "2026-12-18T16:45:41.292Z",
-      "lastError": "Google Flights CAPTCHA / consent challenge"
-    },
-    "allegiant_direct": {
-      "dayKey": "2026-12-18",
-      "monthKey": "2026-12",
-      "callsToday": 1,
-      "callsThisMonth": 17,
-      "totalCalls": 20,
       "totalOk": 0,
-      "totalErrors": 20,
+      "totalErrors": 21,
       "consecutiveFailures": 1,
-      "circuitOpenUntil": "2026-12-18T18:35:13.878Z",
+      "circuitOpenUntil": "2026-12-19T17:39:46.366Z",
       "lastSuccessAt": null,
-      "lastErrorAt": "2026-12-18T16:35:13.878Z",
+      "lastErrorAt": "2026-12-19T15:39:46.366Z",
       "lastError": "Allegiant bot protection HTTP 403 (circuit tripped)"
     },
     "frontier_direct": {
-      "dayKey": "2026-12-18",
+      "dayKey": "2026-12-19",
       "monthKey": "2026-12",
       "callsToday": 1,
-      "callsThisMonth": 17,
-      "totalCalls": 20,
+      "callsThisMonth": 18,
+      "totalCalls": 21,
       "totalOk": 0,
-      "totalErrors": 20,
+      "totalErrors": 21,
       "consecutiveFailures": 1,
-      "circuitOpenUntil": "2026-12-18T18:35:18.159Z",
+      "circuitOpenUntil": "2026-12-19T17:39:50.806Z",
       "lastSuccessAt": null,
-      "lastErrorAt": "2026-12-18T16:35:18.159Z",
+      "lastErrorAt": "2026-12-19T15:39:50.806Z",
       "lastError": "Frontier returned challenge/HTML instead of fare JSON"
     },
     "ignav": {
-      "dayKey": "2026-12-18",
+      "dayKey": "2026-12-19",
       "monthKey": "2026-12",
       "callsToday": 0,
       "callsThisMonth": 2,
@@ -58,6 +58,21 @@
     }
   },
   "runs": [
+    {
+      "startedAt": "2026-12-19T15:39:43.604Z",
+      "finishedAt": "2026-12-19T15:50:22.646Z",
+      "mode": "incremental",
+      "route": null,
+      "mock": false,
+      "attempted": 603,
+      "batchRequests": 602,
+      "batchFilled": 0,
+      "ok": 0,
+      "failed": 1,
+      "rtOk": 0,
+      "byProvider": {},
+      "stopReason": "all active providers exhausted or cooling down"
+    },
     {
       "startedAt": "2026-12-18T16:35:11.529Z",
       "finishedAt": "2026-12-18T16:45:42.759Z",
@@ -343,23 +358,6 @@
       "failed": 1,
       "rtOk": 0,
       "byProvider": {},
-      "stopReason": "all active providers exhausted or cooling down"
-    },
-    {
-      "startedAt": "2026-11-28T18:38:05.903Z",
-      "finishedAt": "2026-11-28T18:44:23.406Z",
-      "mode": "incremental",
-      "route": null,
-      "mock": false,
-      "attempted": 349,
-      "batchRequests": 344,
-      "batchFilled": 0,
-      "ok": 4,
-      "failed": 1,
-      "rtOk": 0,
-      "byProvider": {
-        "ignav": 4
-      },
       "stopReason": "all active providers exhausted or cooling down"
     }
   ]
